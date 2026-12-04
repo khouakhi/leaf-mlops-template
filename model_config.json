@@ -1,0 +1,5 @@
+{
+  "model_repo": "YOUR_HF_USERNAME/leaf-classifier",
+  "revision": "v1",
+  "space_repo": "YOUR_HF_USERNAME/leaf-checker"
+}

@@ -1,0 +1,7 @@
+transformers>=4.40
+datasets
+pillow
+numpy
+huggingface_hub
+pytest
+onnxruntime

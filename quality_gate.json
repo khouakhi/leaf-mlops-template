@@ -1,0 +1,6 @@
+{
+  "test_dataset": "AI-Lab-Makerere/beans",
+  "min_accuracy": 0.85,
+  "max_ms_per_photo": 500,
+  "min_accuracy_poor_light": 0.0
+}
